@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio — Home</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo">Anusu Wilson</h1>
+            <nav class="nav">
+                <a href="index.html" class="active">Home</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="pagetwo.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="profile-photo">
+                    <img src="web image.jpeg" alt="Profile photo of Anusu Wilson" />
+                </div>
+                <h2>Hi, I'm Anusu Wilson</h2>
+                <p class="lead">Diploma-qualified ICT graduate building responsive websites and web applications with clean design and practical functionality.</p>
+                <p>
+                    <a class="btn" href="portfolio.html">View My Work</a>
+                    <a class="btn" style="margin-left:0.5rem;background:#10b981" href="cv.html">View CV</a>
+                    <a class="btn" style="margin-left:0.5rem;background:#6b7280" href="assets/Anusu_Wilson_CV.txt" download>Download CV</a>
+                </p>
+            </div>
+        </section>
+
+        <section class="about container">
+            <h3>About Me</h3>
+            <p>I build responsive websites and simple web apps. This portfolio highlights a few projects and how to reach me.</p>
+        </section>
+
+        <section class="container cv-embed">
+            <h3>Curriculum Vitae</h3>
+            <p><strong>Email:</strong> <a href="mailto:tableywilson@gmail.com">tableywilson@gmail.com</a></p>
+            <div class="cv-content">
+                <h4>Profile</h4>
+                <p>Diploma-qualified ICT graduate with hands-on experience building responsive websites and small web applications. Skilled at turning client requirements into clean, accessible interfaces and simple backend services.</p>
+
+                <h4>Key Skills</h4>
+                <ul>
+                    <li>HTML5, CSS3, responsive layouts, basic JavaScript</li>
+                    <li>Styling with Flexbox & Grid; familiarity with tooling and Git</li>
+                    <li>Basic backend development with Node.js or Python (Flask)</li>
+                </ul>
+
+                <h4>Experience</h4>
+                <p>Entry-level experience supported by freelance website projects, practical IT support tasks, and a strong commitment to learning and delivery.</p>
+
+                <h4>Education</h4>
+                <ul>
+                    <li>Sigalagala National Polytechnic — Diploma in ICT</li>
+                    <li>Senende Boys High School (2019–2022)</li>
+                    <li>Stalon Academy (Primary) (2010–2018)</li>
+                </ul>
+            </div>
+            <p><a class="btn" href="assets/Anusu_Wilson_CV.txt" download>Download CV</a></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <small>© <span id="year"></span> Anusu Wilson — Built with HTML & CSS</small>
+        </div>
+    </footer>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

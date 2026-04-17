@@ -1,0 +1,28 @@
+Anusu Wilson
+Email: tableywilson@gmail.com
+
+Profile
+Diploma-qualified ICT graduate with hands-on experience building responsive websites and small web applications. Skilled at turning requirements into clean, accessible interfaces and simple backend services.
+
+Skills
+- Frontend: HTML5, CSS3, responsive layouts, basic JavaScript
+- Styling: Flexbox, CSS Grid
+- Backend basics: Node.js, Express or Python/Flask
+- Tools: Git, VS Code, basic Linux
+
+Experience
+-- Freelance Web Developer — Self-employed (2023–Present)
+	- Built responsive brochure websites and simple web apps; communicated with clients to gather requirements and deploy sites.
+-- IT / Support Internship — [Organization] (YYYY–YYYY)
+	- Assisted with device setup, troubleshooting and documentation.
+
+Education
+- Sigalagala National Polytechnic — Diploma in ICT
+- Senende Boys High School (2019–2022)
+- Stalon Academy (Primary) (2010–2018)
+
+Projects
+- Personal portfolio site — responsive website showcasing projects (this site).
+
+Notes
+- Replace placeholder dates, organization names, and sample bullets with your real details.

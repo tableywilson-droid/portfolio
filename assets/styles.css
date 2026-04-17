@@ -1,0 +1,66 @@
+/* Simple, responsive portfolio styles */
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial, sans-serif;line-height:1.5;margin:0;color:#1f2937;background:#f8fafc}
+.container{max-width:1000px;margin:0 auto;padding:1rem}
+.site-header{background:#fff;border-bottom:1px solid #e6e9ef}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 1rem}
+.logo{font-size:1.25rem;margin:0}
+.logo.small{font-size:1rem}
+.nav a{color:#374151;margin-left:1rem;text-decoration:none;padding:0.25rem 0.5rem;border-radius:4px}
+.nav a.active,.nav a:hover{background:#eef2ff;color:#1e40af}
+.hero{padding:4rem 0;background:linear-gradient(90deg,#eef2ff 0%,#ffffff 100%);text-align:center}
+.hero .profile-photo img{width:160px;height:160px;object-fit:cover;border-radius:9999px;margin:0 auto 1.5rem;display:block;box-shadow:0 16px 40px rgba(15,23,42,0.12);border:4px solid #fff}
+.hero h2{margin:0 0 0.5rem;font-size:2rem}
+.lead{color:#374151;max-width:60ch;margin:0 auto 1rem}
+.btn{display:inline-block;background:#1e40af;color:#fff;padding:0.5rem 1rem;border-radius:6px;text-decoration:none}
+.about{padding:2rem 1rem}
+.site-footer{padding:1rem 0;margin-top:2rem;text-align:center;color:#6b7280}
+
+/* Projects grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+.card{background:#fff;border:1px solid #e6e9ef;border-radius:8px;padding:1rem}
+.card h3{margin:0.5rem 0 0.25rem}
+.links a{color:#1e40af;text-decoration:none}
+.thumb{height:140px;border-radius:6px;background-size:cover;background-position:center;margin-bottom:0.75rem}
+.thumb--proj1{background:linear-gradient(135deg,#f97316,#fb923c)}
+.thumb--proj2{background:linear-gradient(135deg,#06b6d4,#3b82f6)}
+.thumb--proj3{background:linear-gradient(135deg,#34d399,#10b981)}
+
+/* Contact form */
+.contact-form{max-width:640px}
+.contact-form label{display:block;margin-bottom:0.75rem;color:#374151}
+.contact-form input,.contact-form textarea{width:100%;padding:0.5rem;border:1px solid #d1d5db;border-radius:6px;margin-top:0.25rem}
+.contact-form .btn{border:none}
+
+.contact-qr{background:#fff;border:1px solid #e6e9ef;border-radius:12px;padding:1rem;max-width:360px;margin:1rem 0}
+.contact-qr p{margin:0 0 0.75rem;color:#374151;font-weight:600}
+.contact-qr img{display:block;width:100%;max-width:220px;height:auto;border-radius:12px;border:1px solid #d1d5db}
+.contact-note{margin-top:1rem;color:#475569;font-size:0.95rem}
+
+.resume-intro{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;background:#fff;border:1px solid #e6e9ef;border-radius:14px;padding:1.5rem;margin-bottom:1rem}
+.resume-intro .eyebrow{margin:0 0 0.75rem;font-size:0.85rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:#4338ca}
+.resume-intro h2{margin:0 0 0.5rem;font-size:2.1rem}
+.resume-intro .subhead{margin:0;color:#475569;max-width:42rem}
+.resume-contact{min-width:240px}
+.resume-contact p{margin:0.45rem 0;color:#334155}
+.resume-contact a{color:#1e40af;text-decoration:none}
+
+.resume-summary{background:#fff;border:1px solid #e6e9ef;border-radius:14px;padding:1.5rem;margin-bottom:1.25rem}
+.resume-summary h3{margin-top:0;color:#0f172a}
+.resume-summary p{margin:0.75rem 0 0;color:#475569;line-height:1.8}
+
+.resume-grid{display:grid;grid-template-columns:1fr 2fr;gap:1.5rem}
+.resume-side .section-card,.resume-main .section-card{background:#fff;border:1px solid #e6e9ef;border-radius:14px;padding:1.25rem;margin-bottom:1rem}
+.resume-side h3,.resume-main h3{margin-top:0;color:#0f172a}
+.resume-list{margin:0;padding-left:1.25rem;color:#334155}
+.resume-list li{margin:0.6rem 0;line-height:1.7}
+.job{margin-bottom:1.25rem}
+.job strong{display:block;margin-bottom:0.35rem;color:#111827}
+.job-meta{margin:0 0 0.85rem;color:#475569;font-size:0.95rem}
+.resume-actions{margin-top:1.5rem}
+.btn-secondary{background:#6b7280}
+
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.resume-grid{grid-template-columns:1fr}}
+@media (max-width:800px){.resume-intro{flex-direction:column}.resume-contact{min-width:auto}}
+@media (max-width:600px){.grid{grid-template-columns:1fr}.site-header .container{flex-direction:column;align-items:flex-start}.nav{margin-top:0.5rem}}
+@media (max-width:600px){.grid{grid-template-columns:1fr}.site-header .container{flex-direction:column;align-items:flex-start}.nav{margin-top:0.5rem}}

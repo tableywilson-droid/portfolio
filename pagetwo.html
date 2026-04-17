@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Anusu Wilson</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo small">Anusu Wilson</h1>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="pagetwo.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Get In Touch</h2>
+        <p>If you'd like to work together, send a message below, email me at <a href="mailto:tableywilson@gmail.com">tableywilson@gmail.com</a>, or reach me on WhatsApp.</p>
+        <p>WhatsApp: <a href="https://wa.me/254712601642" target="_blank" rel="noreferrer">+254 712 601 642</a></p>
+        <p>SMS: <a href="sms:+254712601642">+254 712 601 642</a> (tap on mobile to send a text)</p>
+        <p>I usually reply within 24 hours. The form below opens your email app so your message arrives directly in my inbox.</p>
+        <div class="contact-qr">
+            <p>Scan to message me on WhatsApp:</p>
+            <a href="https://wa.me/254712601642" target="_blank" rel="noreferrer">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/254712601642" alt="WhatsApp QR code for +254712601642">
+            </a>
+        </div>
+
+        <form class="contact-form" id="contactForm" onsubmit="return sendContactEmail();">
+            <label>Name
+                <input type="text" id="contactName" name="name" required>
+            </label>
+            <label>Email
+                <input type="email" id="contactEmail" name="email" required>
+            </label>
+            <label>Message
+                <textarea id="contactMessage" name="message" rows="6" required></textarea>
+            </label>
+            <p><button type="submit" class="btn">Send Message</button></p>
+        </form>
+        <p class="contact-note">This will open your email app so you can send the message directly to my inbox.</p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <small>© <span id="year2"></span> Anusu Wilson</small>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year2').textContent = new Date().getFullYear();
+
+        function sendContactEmail() {
+            const name = document.getElementById('contactName').value.trim();
+            const email = document.getElementById('contactEmail').value.trim();
+            const message = document.getElementById('contactMessage').value.trim();
+
+            if (!name || !email || !message) {
+                alert('Please fill in all fields before sending.');
+                return false;
+            }
+
+            const subject = encodeURIComponent('Work inquiry from ' + name);
+            const body = encodeURIComponent(
+                'Name: ' + name + '\n' +
+                'Email: ' + email + '\n\n' +
+                'Message:\n' + message + '\n'
+            );
+            window.location.href = 'mailto:tableywilson@gmail.com?subject=' + subject + '&body=' + body;
+            return false;
+        }
+    </script>
+</body>
+</html>
